@@ -2,4 +2,5 @@
 <item>
 	<version>5.4.4.6</version>
     <url>https://mirror-trading-manager.b-cdn.net/Test/Mirror5.App.Major.zip</url>
+	<executable>Mirror5.App.exe</executable>
 </item>
